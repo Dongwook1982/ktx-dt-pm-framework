@@ -1,0 +1,58 @@
+=======================================================================
+DATA AVAILABILITY STATEMENT
+(revised — defensible version)
+=======================================================================
+
+Raw 1 kHz sensor streams from the KTX Gyeongbu line corridor are not
+publicly available due to contractual confidentiality obligations with
+KORAIL (Korea Railroad Corporation).
+
+A physics-based synthetic dataset that replicates the statistical
+properties, physical behaviour, and temporal structure of the monitoring
+system described in this paper—including 527,040 one-minute records
+spanning the full 12-month test period (July 2023–June 2024) across ten
+sensor channels—is publicly available at:
+
+  https://github.com/dl-enc-civil/ktx-dt-pm-framework
+
+The repository also contains:
+  (1) the CNN-LSTM model architecture code (PyTorch);
+  (2) the complete feature engineering and anti-leakage pipeline,
+      including chronological train/validation/test splitting and
+      temperature compensation procedures;
+  (3) the SHAP analysis code; and
+  (4) a requirements file enabling full environment reproduction.
+
+The synthetic dataset is generated from published physical parameters
+(bridge geometry, material properties, train axle loads, and climatic
+data for Seoul) and does not contain any proprietary operational data.
+Researchers wishing to verify the reported results (R² = 0.971,
+RMSE = 0.196 mm) may run the provided pipeline on the synthetic dataset;
+small deviations from the paper values are expected owing to the
+stochastic nature of the synthetic data generation.
+
+=======================================================================
+KOREAN VERSION (for journal submission cover letter)
+=======================================================================
+
+본 연구에서 사용된 KTX 경부선 1 kHz 원시 센서 스트림 데이터는
+한국철도공사(KORAIL)와의 계약상 비밀유지 의무로 인해 공개할 수 없습니다.
+
+본 논문에 기술된 모니터링 시스템의 통계적 특성과 물리적 거동을
+재현하는 물리 기반 합성 데이터셋(12개월 테스트 기간 1분 해상도
+527,040개 레코드, 10개 센서 채널)은 다음 저장소에서 공개적으로
+제공됩니다:
+
+  https://github.com/dl-enc-civil/ktx-dt-pm-framework
+
+저장소에는 다음이 포함됩니다:
+  (1) CNN-LSTM 모델 아키텍처 코드 (PyTorch)
+  (2) 데이터 누수 방지를 위한 시간 순서적 분할 및 온도 보정을
+      포함한 특징 추출 파이프라인
+  (3) SHAP 분석 코드
+  (4) 환경 재현을 위한 requirements.txt
+
+합성 데이터는 공개된 물리 파라미터(교량 기하학, 재료 특성,
+철도 차량 축 하중, 서울 기후 데이터)를 기반으로 생성되었으며,
+독점적인 운영 데이터를 포함하지 않습니다.
+=======================================================================
